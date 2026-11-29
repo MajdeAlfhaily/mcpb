@@ -170,3 +170,11 @@ yarn test
 # License
 
 This project is licensed under the Apache License 2.0 for new contributions, with existing code under MIT - see the [LICENSE](LICENSE) file for details.
+
+
+## 🚧 Pre-release Notice
+This is a 0.x unstable release.
+Public APIs can break without prior notice.
+Do not run this on production critical workloads.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
